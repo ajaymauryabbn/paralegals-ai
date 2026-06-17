@@ -1,4 +1,5 @@
 import { NextRequest } from "next/server";
+import { auth } from "@clerk/nextjs/server";
 import { streamText } from "ai";
 import { createDeepSeek } from "@ai-sdk/deepseek";
 import type { CourtCase } from "@/lib/courtlistener";
@@ -39,6 +40,11 @@ function buildCaseContext(cases: CourtCase[]): string {
 }
 
 export async function POST(req: NextRequest) {
+  const { userId } = await auth();
+  if (!userId) {
+    return new Response("Unauthorized", { status: 401 });
+  }
+
   let body: { query: string; jurisdiction: string; cases: CourtCase[] };
 
   try {
