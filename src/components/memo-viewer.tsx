@@ -29,7 +29,7 @@ export function MemoViewer({ text, streaming }: MemoViewerProps) {
 
   return (
     <div className="rounded-xl border bg-card">
-      <ScrollArea className="h-[520px] px-6 py-5">
+      <ScrollArea className="max-h-[520px] px-6 py-5">
         <div className="space-y-0.5 text-sm leading-relaxed">
           {text.split("\n").map((line, i) => {
             if (line.startsWith("## ")) {
