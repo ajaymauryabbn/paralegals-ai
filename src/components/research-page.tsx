@@ -105,7 +105,7 @@ export function ResearchPage() {
               <UserButton />
             ) : (
               <SignInButton mode="modal">
-                <Button variant="outline" size="sm">Sign in</Button>
+                <Button variant="outline">Sign in</Button>
               </SignInButton>
             )}
           </div>
@@ -120,7 +120,7 @@ export function ResearchPage() {
               Sign in to run research queries and generate IRAC memos.
             </p>
             <SignInButton mode="modal">
-              <Button size="sm">Sign in to get started</Button>
+              <Button>Sign in to get started</Button>
             </SignInButton>
           </div>
         )}
