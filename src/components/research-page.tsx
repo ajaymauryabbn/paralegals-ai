@@ -93,7 +93,7 @@ export function ResearchPage() {
           <div className="space-y-1">
             <div className="flex items-center gap-2.5">
               <Scale className="h-5 w-5 text-muted-foreground" />
-              <h1 className="text-xl font-semibold tracking-tight">Paralegals.ai</h1>
+              <h1 className="text-2xl font-semibold tracking-tight">Paralegals.ai</h1>
               <Badge variant="secondary" className="text-xs">Beta</Badge>
             </div>
             <p className="text-sm text-muted-foreground pl-7">
