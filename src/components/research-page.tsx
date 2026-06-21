@@ -76,6 +76,7 @@ export function ResearchPage() {
 
         setPhase("done");
       } catch (err) {
+        setMemo("");
         setError(err instanceof Error ? err.message : "Research failed. Please try again.");
         setPhase("idle");
       }
