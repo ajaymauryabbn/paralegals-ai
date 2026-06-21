@@ -88,8 +88,7 @@ export function ResearchPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      <div className="mx-auto max-w-4xl px-6 py-12 space-y-8">
-        {/* Header */}
+      <header className="mx-auto max-w-4xl px-6 pt-12">
         <div className="flex items-start justify-between gap-4">
           <div className="space-y-1">
             <div className="flex items-center gap-2.5">
@@ -111,7 +110,9 @@ export function ResearchPage() {
             )}
           </div>
         </div>
+      </header>
 
+      <main className="mx-auto max-w-4xl px-6 pb-12 pt-8 space-y-8">
         {/* Auth gate */}
         {!isSignedIn && (
           <div className="rounded-xl border bg-card p-6 text-center space-y-3">
@@ -205,7 +206,7 @@ export function ResearchPage() {
             </div>
           </>
         )}
-      </div>
+      </main>
     </div>
   );
 }
