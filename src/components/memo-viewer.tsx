@@ -56,7 +56,7 @@ export function MemoViewer({ text, streaming }: MemoViewerProps) {
               return <div key={i} className="h-3" />;
             }
             return (
-              <p key={i} className="text-muted-foreground">
+              <p key={i} className="text-foreground/80">
                 {renderInline(line)}
               </p>
             );
