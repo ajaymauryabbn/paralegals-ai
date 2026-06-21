@@ -115,10 +115,25 @@ export function ResearchPage() {
       <main className="mx-auto max-w-4xl px-6 pb-12 pt-8 space-y-8">
         {/* Auth gate */}
         {!isSignedIn && (
-          <div className="rounded-xl border bg-card p-6 text-center space-y-3">
-            <p className="text-sm text-muted-foreground">
-              Sign in to run research queries and generate IRAC memos.
-            </p>
+          <div className="rounded-xl border bg-card p-8 space-y-6">
+            <div className="space-y-2">
+              <p className="text-base font-medium text-foreground">Research federal case law in seconds.</p>
+              <p className="text-sm text-muted-foreground">Sign in to search precedential cases, filter by jurisdiction, and generate IRAC-formatted memos with verified citations.</p>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm text-muted-foreground">
+              <div className="space-y-1">
+                <p className="font-medium text-foreground">Case Search</p>
+                <p>Searches CourtListener&apos;s database of precedential federal opinions.</p>
+              </div>
+              <div className="space-y-1">
+                <p className="font-medium text-foreground">Jurisdiction Filter</p>
+                <p>Scope to a circuit, district court, or all federal courts.</p>
+              </div>
+              <div className="space-y-1">
+                <p className="font-medium text-foreground">IRAC Memos</p>
+                <p>AI-drafted memos with citations you can verify and cite.</p>
+              </div>
+            </div>
             <SignInButton mode="modal">
               <Button>Sign in to get started</Button>
             </SignInButton>
